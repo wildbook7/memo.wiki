@@ -1,5 +1,15 @@
 
-[『図解 うまくなる技術』](http://maru-publishing.co.jp/umakunaru)・・・「52のメソッド」[その1](https://maru-pub.hatenablog.com/entry/2018/05/21/114307)
+[『図解 うまくなる技術』](http://maru-publishing.co.jp/umakunaru)・・・「11の行動技術」「52のメソッド([その1](https://maru-pub.hatenablog.com/entry/2018/05/21/114307))」
+
+1.気持ちを整えて始める ― 「Be Proactive」に近い
+
+2.目標は具体的に設定する ― 「Begin With the End in Mind」に近い
+
+3.使える時間を見積もる ― 「Begin With the End in Mind」に近い
+
+4.小さく始める ― 「Put First Things First」に近い
+
+5.お手本やライバルを見つける ― 「Begin With the End in Mind」に近い
 
 ■備忘録■
 
