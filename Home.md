@@ -1,5 +1,10 @@
 
-[『図解 うまくなる技術』](http://maru-publishing.co.jp/umakunaru)・・・「11の行動技術」「52のメソッド([その1](https://maru-pub.hatenablog.com/entry/2018/05/21/114307))」
+[『図解 うまくなる技術』](http://maru-publishing.co.jp/umakunaru)
+
+「52のメソッド」・・・[その1から](https://maru-pub.hatenablog.com/entry/2018/05/21/114307)
+, [PDCAサイクル](https://maru-pub.hatenablog.com/entry/2018/09/03/130325)
+
+「11の行動技術」
 
 1.気持ちを整えて始める ― 「Be Proactive」に近い
 
