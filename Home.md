@@ -1,3 +1,6 @@
+[『The 7 Habits』](https://www.franklincovey.com/the-7-habits.html)
+
+[『ニック式 英会話』](https://nic-english.com/)・・・英語学習において、波長が合って視聴しやすい
 
 [『図解 うまくなる技術』](http://maru-publishing.co.jp/umakunaru)
 
