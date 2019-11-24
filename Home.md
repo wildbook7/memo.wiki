@@ -4,7 +4,7 @@
 
 [『図解 うまくなる技術』](http://maru-publishing.co.jp/umakunaru)
 
-「52のメソッド」・・・[その1から](https://maru-pub.hatenablog.com/entry/2018/05/21/114307)
+「52のメソッド」・・・[その1から](https://maru-pub.hatenablog.com/archive/2018/05)
 , [PDCAサイクル](https://maru-pub.hatenablog.com/entry/2018/09/03/130325)
 
 「11の行動技術」
